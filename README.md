@@ -17,6 +17,9 @@
 >
 > If you run DREM today, see [Moving to DeepRacer on AWS](#moving-to-deepracer-on-aws).
 
+**Thank you!** Thanks to everyone who has helped with DREM over the years, whether with
+code or behind the scenes. Couldn't have done it without you all!
+
 ## Moving to DeepRacer on AWS
 
 1. **Export your data before you tear anything down.** `scripts/drem_export.py` writes
@@ -497,7 +500,7 @@ the setting.
 ### Upgrade to v3.4.0 through v3.3.1
 
 v3.4.0 needs a newer CDK CLI than the one the v3.3.0 pipeline uses, and a pipeline can only update
-its own CLI after a successful build. v3.3.1 changes nothing except that CLI version, so upgrade in
+its own CLI after a successful build. v3.3.1 only updates the pipeline's own tooling, so upgrade in
 sequence: **v3.3.0 → v3.3.1 → v3.4.0**. Let the v3.3.1 pipeline run finish (it updates itself, then
 redeploys) before you move to v3.4.0. If you follow `release/stable`, this happens automatically as
 each release is published.
@@ -590,8 +593,3 @@ See [CONTRIBUTING](CONTRIBUTING.md#security-issue-notifications) for more inform
 ## License
 
 This library is licensed under the MIT-0 License. See the [LICENSE](LICENSE.md) file.
-
-## Thank you
-
-Thanks to everyone who has helped with DREM over the years, whether with code or behind
-the scenes. Couldn't have done it without you all!
